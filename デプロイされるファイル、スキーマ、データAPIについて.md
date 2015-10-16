@@ -64,6 +64,7 @@ hobby{}
     * link hrefにキー(/registration/0-4-2-4-1-4-2)が入っています。0-4-2-4-1-4-2は自動的に振られたユニークな番号です。
     * idには{キー},{リビジョン}が入っています。（/registration/0-4-2-4-1-4-2,1） 
     * GET http://localhost:8000/d/{キー}?e でJSONを取得することができます。/dがデータ入出力用APIと思ってください。
+      * ?eはentryの意味です。ちなみに、?fとするとfeed、つまり配下のentry全てを取得することができます。
       * (GET http://localhost:8000/d/registration/0-4-2-4-1-4-2?e の結果が以下になります)
     * ちなみに、&xをつけるとxmlが表示されるのでブラウザでログインした状態で実行してみてください。
       * (GET http://localhost:8000/d/registration/0-4-2-4-1-4-2?e&x とするとxmlが表示されます）
