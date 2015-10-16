@@ -20,7 +20,7 @@
      * food      <= フォルダの中のデータです。この内容で登録されます。
 
 * 補足
-  * ※１:ACL設定はcontributorタグで行います。以下は、/cssのフォルダのACL設定であり、管理者グループ(/_group/$admin)にCRUD権限(登録C、読込R、更新U、削除D)と、すべてのユーザ(*)に読込R権限を与えています。
+  * ※１: setupの_htmlにはxmlの形式でデータが入っています。ACL設定はcontributorタグで行います。以下は、/cssのフォルダのACL設定であり、管理者グループ(/_group/$admin)にCRUD権限(登録C、読込R、更新U、削除D)と、すべてのユーザ(*)に読込R権限を与えています。
     * link rel=selfのhrefに/_html/cssとありますが、これが/cssフォルダであることを意味しています。つまり、これは http://demo.vte.cx/css にマッピングされます。(_htmlは省略されます）
 ```
 <feed>
