@@ -4,6 +4,6 @@
 gulp serve -h http://demo.vte.cx
 ```
 
-/login.html でログインします
+http://localhost:8000/login.html からログインします
 
  * reflexworks.test@gmail.com / pass2015
