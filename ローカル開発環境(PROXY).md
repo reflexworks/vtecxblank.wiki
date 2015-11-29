@@ -7,6 +7,6 @@ gulp
 ```
  * 以下のコマンドで自動的にブラウザが立ち上がりローカル開発環境を利用できます。
 ```
-gulp serve -h http://demo.vte.cx
+gulp serve -h http://{サービス名}.vte.cx
 ```
 
