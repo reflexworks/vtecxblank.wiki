@@ -1,4 +1,3 @@
 ###  vtecxblankプロジェクトへようこそ
 
-* [環境設定](https://github.com/reflexworks/vtecxblank/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
-* [ローカル開発環境](https://github.com/reflexworks/vtecxblank/wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83(PROXY))
+* 使い方については[Qiitaの記事](http://qiita.com/advent-calendar/2015/vtecx?share=true)か、[仕様](http://reflexworks.jp/documentation.html)を参照してください。
